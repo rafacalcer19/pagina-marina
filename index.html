@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Marina ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#09070d; --wine:#741d36; --blue:#263d68;
+  --pink:#d58ba0; --text:#eadce2; --muted:#aa9aa5;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',serif}
+body::before {
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:radial-gradient(circle at 15% 20%,#49172b55,transparent 40%),radial-gradient(circle at 85% 70%,#263d6855,transparent 45%);
+}
+nav {position:fixed;top:0;width:100%;padding:20px 8%;display:flex;justify-content:space-between;background:#09070de8;backdrop-filter:blur(12px);z-index:10}
+nav a {color:var(--pink);text-decoration:none}
+nav div {display:flex;gap:22px}
+nav div a {color:var(--muted)}
+section {max-width:1100px;margin:auto;padding:100px 7%}
+h1,h2,h3 {font-family:'Playfair Display',serif;font-weight:400}
+h2 {font-size:clamp(35px,6vw,55px);font-style:italic}
+p {font-size:20px;line-height:1.7}
+.heading {text-align:center;margin-bottom:45px}
+.heading span {color:var(--pink);letter-spacing:4px;text-transform:uppercase;font-size:13px}
+.heading h2 {margin:12px 0}
+.heading p {color:var(--muted)}
+.hero {min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 20px}
+.hero small {letter-spacing:5px;color:var(--pink)}
+.hero h1 {font-size:clamp(75px,13vw,130px);font-style:italic;background:linear-gradient(120deg,#f3dce4,#a94b6a,#8ca5d0);background-clip:text;color:transparent}
+.hero p {color:#c4b5c0;margin:15px 0 30px}
+.btn {display:inline-block;padding:12px 28px;border:1px solid var(--pink);background:#741d362e;color:var(--text);text-decoration:none;font-size:18px;transition:.3s;cursor:pointer}
+.btn:hover {background:var(--wine)}
+.rose {font-size:35px;margin:15px}
+.story {max-width:750px;text-align:center;margin:auto;border-block:1px solid #a94b6a55;padding:35px}
+.story em {color:var(--pink)}
+.counters {display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card {padding:35px 20px;text-align:center;border:1px solid #a94b6a66;background:linear-gradient(145deg,#38152370,#12101b)}
+.card.blue {border-color:#526eaa;background:linear-gradient(145deg,#1c2b4970,#12101b)}
+.card h3 {font-size:27px}
+.date {color:var(--pink);margin:8px}
+.blue .date {color:#8ba6d7}
+.time {display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:25px}
+.time div {background:#ffffff0d;padding:12px 2px}
+.time strong {display:block;font-size:27px}
+.time small {color:var(--muted);font-size:11px}
+.card footer {color:var(--pink);margin-top:20px;font-style:italic}
+.letter {max-width:750px;margin:auto;padding:40px;background:#211720;border:1px solid #8e435a77;box-shadow:0 20px 60px #0008}
+.letter h3 {color:var(--pink);font-size:32px;margin-bottom:25px;font-style:italic}
+.letter p {margin-bottom:16px}
+.signature {text-align:right;color:var(--pink);font-style:italic}
+.gallery {display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.photo {height:220px;background:linear-gradient(145deg,#321724,#18233b);border:1px solid #ffffff20;position:relative;overflow:hidden;display:grid;place-items:center}
+.photo img {width:100%;height:100%;object-fit:cover}
+.photo span {position:absolute;bottom:0;background:#09070de0;width:100%;padding:10px;text-align:center}
+.upload {text-align:center;margin-top:25px}
+.music,.secret {max-width:600px;margin:auto;text-align:center;padding:35px;background:linear-gradient(140deg,#351624,#17233b);border:1px solid #8e435a77}
+.music h3,.secret h3 {font-size:30px;margin:10px}
+.music p,.secret p {color:var(--muted);margin:15px}
+.secret-message {display:none;color:#e5c8db;font-style:italic;margin-top:25px}
+.secret-message.show {display:block}
+.final {text-align:center;padding:130px 20px}
+.final h2 {background:linear-gradient(120deg,#e8bacb,#819bcf);background-clip:text;color:transparent}
+.final p {color:var(--muted);margin-top:20px}
+.final span {display:block;color:var(--pink);font-size:40px;margin-top:25px}
+body>footer {text-align:center;padding:25px;color:var(--muted);border-top:1px solid #ffffff15}
+@media(max-width:700px) {
+  nav div {gap:12px;font-size:14px}
+  .counters {grid-template-columns:1fr}
+  .gallery {grid-template-columns:repeat(2,1fr)}
+  .photo {height:170px}
+  .letter {padding:25px}
+}
+@media(max-width:400px) {
+  nav div {gap:8px}
+  .gallery {grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#inicio">M ♡</a>
+  <div>
+    <a href="#historia">Historia</a>
+    <a href="#tiempo">Tiempo</a>
+    <a href="#carta">Carta</a>
+    <a href="#recuerdos">Fotos</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <small>NUESTRA HISTORIA</small>
+  <h1>Marina</h1>
+  <p>La niña más bonita de todas 🥀</p>
+  <div class="rose">♡</div>
+  <a href="#historia" class="btn">Entrar en lo mas profundo de mi corazon</a>
+</header>
+
+<section id="historia">
+  <div class="heading"><span>01 · Nuestra historia</span><h2>Todo comenzó contigo</h2></div>
+  <div class="story">
+    <p>Siempre buscaba una novia y siempre me decian, ya te llegara sin que la busques y me enfadaba porque no creia en eso hasta que te conoci
+      <br><em>Me alegra que en esta tierra nos hayamos conocido</em></p>
+  </div>
+</section>
+
+<section id="tiempo">
+  <div class="heading"><span>02 · Las fechas mas importantes de mi vida</span><h2>Dos fechas, una vida entera</h2></div>
+  <div class="counters">
+    <article class="card">
+      <h3>El primer dia c:</h3>
+      <div class="date">30 · 07 · 2026</div>
+      <p></p>
+      <div class="time" id="first"></div>
+      <footer>La mejor casualidad ♡</footer>
+    </article>
+    <article class="card blue">
+      <h3>El dia mas feliz del mundo</h3>
+      <div class="date">31 · 10 · 2026</div>
+      <p>Cuando te pedi salir~</p>
+      <div class="time" id="second"></div>
+      <footer>El comienzo de nuestra historia ♡</footer>
+    </article>
+  </div>
+</section>
+
+<section id="carta">
+  <div class="heading"><span>03 · Para ti</span><h2>Querida Mar...</h2></div>
+  <div class="letter">
+    <h3>Mi niña preciosa,</h3>
+    <p>No encuentro las palabras para explicar lo que llego a sentir en mi corazoncito por ti</p>
+    <p>Me alegra haber empezado aquella conversación tan filosofica contigo y que todo nos haya llevado hasta aquí.</p>
+    <p>Sin saber que ambos nos ayudamos a poder seguir con nuestras vidas ya que los dos estabamos en un punto pesimo de esta misma conseguiste enamorarme con tu gran corazon</p>
+    <p>Como no encuentro las palabras intento demostrarlo con actos de lo que se hacer y esto es un intento de demostrarte amor</p>
+    <p>No se si esta pagina es muy cutre, puede ser pero intento lo que puedo jsjsjs</p>
+    <p>No puedo decirte mas que gracias, gracias y gracias. Le has robado el corazon a este ladrón</p>
+    <p class="signature">Con todo mi cariño.
+      El ladrón ♡</p>
+  </div>
+</section>
+
+
+
+<section>
+  <div class="heading"><span>05 · Nuestra música</span><h2>Canciones para nosotros</h2></div>
+  <div class="music">
+    <div style="font-size:45px">🎧</div>
+    <h3>Our playlist ♡</h3>
+    <p>Nuestra playlist muack</p>
+    <a class="btn" href="https://open.spotify.com/playlist/1qmSfzLDYN44Ib7Q2isCpE?si=c1552e5f9632481d" target="_blank" rel="noopener">Escuchar playlist ♡</a>
+  </div>
+</section>
+
+<section id="secreto">
+  <div class="heading"><span>06 · Secreto secretoso</span><h2>Para ti <3</h2></div>
+  <div class="secret">
+    <div style="font-size:40px"></div>
+    <h3>¿Quieres verlo?</h3>
+    <p>Pues toca aqui</p>
+    <button class="btn" id="secretBtn">Era aqui mi amor ♡</button>
+    <div class="secret-message" id="message">
+      Eres lo mejor que me ha pasado en toda mi vida mi amor, cuando tengo un mal dia y te llamo de repente se convierte en el mejor dia solo escuchando tu voz me animo, me generas tanta serotonina y oxcitocina que nada en el mundo
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <h2>To my favorite bichito.</h2>
+  <p>Esto es solo el principio de nuestra historia.</p>
+  <span>♥</span>
+</section>
+
+<footer>HECHO CON CARIÑO · PARA MARINA · 2026 ♡</footer>
+
+<script>
+// Contadores: hora local española
+const format = n => String(n).padStart(2,"0");
+function counter(id,date) {
+  const diff = Date.now()-date.getTime();
+  const el = document.getElementById(id);
+  if(diff<0) {
+    el.innerHTML="<div>La fecha todavía no ha llegado ♡</div>";
+    return;
+  }
+  const total = Math.floor(diff/1000);
+  const values = [
+    Math.floor(total/86400),
+    Math.floor(total%86400/3600),
+    Math.floor(total%3600/60),
+    total%60
+  ];
+  el.innerHTML = values.map((v,i)=>`<div><strong>${format(v)}</strong><small>${["DÍAS","HORAS","MIN","SEG"][i]}</small></div>`).join("");
+}
+function update() {
+  counter("first",new Date(2026,6,30));
+  counter("second",new Date(2026,9,31));
+}
+update();
+setInterval(update,1000);
+
+// Mensaje secreto
+document.getElementById("secretBtn").onclick=()=>{
+  const msg=document.getElementById("message");
+  msg.classList.toggle("show");
+  document.getElementById("secretBtn").textContent=
+    msg.classList.contains("show")?"Cerrar ♡":"Descubrir ♡";
+};
+
+// Galería
+document.getElementById("photos").onchange=e=>{
+  [...e.target.files].forEach(file=>{
+    if(!file.type.startsWith("image/")) return;
+    const photo=document.createElement("div");
+    photo.className="photo";
+    const img=document.createElement("img");
+    img.src=URL.createObjectURL(file);
+    img.alt="Recuerdo";
+    const label=document.createElement("span");
+    label.textContent="Un recuerdo nuestro ♡";
+    photo.append(img,label);
+    document.getElementById("gallery").append(photo);
+  });
+  e.target.value="";
+};
+</script>
+</body>
+</html>
